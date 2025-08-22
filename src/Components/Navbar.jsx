@@ -17,9 +17,9 @@ const Navbar = () => {
             <li>
                 <Link href={"/products"}>Products</Link>
             </li>
-            {/* <li>
-                <Link href={"/"}>Home</Link>
-            </li> */}
+            <li>
+                <Link href={"/dashboard/add-product"}>Add Products</Link>
+            </li>
             {/* <li>
                 <Link href={"/"}>About us</Link>
             </li>

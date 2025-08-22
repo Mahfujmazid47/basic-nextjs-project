@@ -21,7 +21,7 @@ const Login = () => {
 
   const onSubmit = async (data) => {
     const { email, password } = data;
-    toast("Submitting...")
+    toast("Submitting...");
 
     try {
       const res = await signIn("credentials", {

@@ -6,7 +6,7 @@ import { collectionNameObj, dbConnect } from "@/library/dbConnect";
 export const loginUser = async(payload) => {
     const { email, password } = payload;
 
-    const usersCollection = dbConnect(collectionNameObj.usersCollection);
+    const usersCollection = await dbConnect(collectionNameObj.usersCollection);
     const user = await usersCollection.findOne({email});
 
     if(!user) return null;

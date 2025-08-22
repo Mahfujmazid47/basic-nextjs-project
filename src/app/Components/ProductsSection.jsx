@@ -6,8 +6,8 @@ import { collectionNameObj, dbConnect } from "@/library/dbConnect";
 
 const ProductsSection = async () => {
 
-    const productsCollection = dbConnect(collectionNameObj.productsCollection);
-    const products = await productsCollection.find({}).limit(4).toArray();
+    const productsCollection = await dbConnect(collectionNameObj.productsCollection);
+    const products = await productsCollection.find({}).limit(8).toArray();
     console.log(products);
 
 

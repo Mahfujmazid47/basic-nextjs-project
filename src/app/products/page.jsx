@@ -5,7 +5,7 @@ import { collectionNameObj, dbConnect } from "@/library/dbConnect";
 
 const AllProductsPage = async () => {
 
-    const productsCollection = dbConnect(collectionNameObj.productsCollection);
+    const productsCollection = await dbConnect(collectionNameObj.productsCollection);
     const products = await productsCollection.find({}).toArray();
     console.log(products);
 
@@ -21,13 +21,13 @@ const AllProductsPage = async () => {
                 <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
                     {products.map((product) => (
                         <div
-                            key={product.product_id}
+                            key={product._id}
                             className="bg-base-100 shadow-lg rounded-2xl overflow-hidden hover:shadow-2xl transition-shadow duration-300 flex flex-col"
                         >
                             {/* Product Image */}
                             <div className="relative w-full h-52">
                                 <Image
-                                    src={product.image}
+                                    src={product.image || "https://plus.unsplash.com/premium_photo-1679513691474-73102089c117?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8V2lyZWxlc3MlMjBIZWFkcGhvbmVzfGVufDB8fDB8fHww"}
                                     alt={product.name}
                                     fill
                                     className="object-cover"

@@ -1,11 +1,10 @@
-import { collectionNameObj, dbConnect } from '@/library/dbConnect';
-import { ObjectId } from 'mongodb';
+
 import React from 'react';
 import Image from "next/image";
 
 const serviceDetailsPage = async ({ params }) => {
     const p = await params;
-    const res = await fetch(`https://localhost:3000/api/service/${p.id}`)
+    const res = await fetch(`http://localhost:3000/api/product/${p.id}`)
     const product = await res.json();
 
 

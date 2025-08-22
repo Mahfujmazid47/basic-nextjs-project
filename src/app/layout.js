@@ -4,6 +4,7 @@ import Navbar from "@/Components/Navbar";
 import Hero from "@/Components/Hero";
 import { Toaster } from "react-hot-toast";
 import NextAuthProvider from "@/Providers/NextAuthProvider";
+import Footer from "@/Components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,6 +30,7 @@ export default function RootLayout({ children }) {
         <NextAuthProvider>
           <Navbar />
           {children}
+          <Footer />
           <Toaster position="top-right" />
         </NextAuthProvider>
       </body>
