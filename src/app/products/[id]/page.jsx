@@ -4,10 +4,10 @@ import React from 'react';
 import Image from "next/image";
 
 const serviceDetailsPage = async ({ params }) => {
-
     const p = await params;
-    const productsCollection = dbConnect(collectionNameObj.productsCollection);
-    const product = await productsCollection.findOne({ _id: new ObjectId(p.id) });
+    const res = await fetch(`https://localhost:3000/api/service/${p.id}`)
+    const product = await res.json();
+
 
     if (!product) {
         return <p className="text-center text-xl text-red-500 font-semibold mt-10">Product not found</p>;

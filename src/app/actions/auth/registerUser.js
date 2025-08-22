@@ -7,7 +7,7 @@ export const registerUser = async(payload) => {
 
     //Validation 
     const {email, password } = payload;
-    if(!email || !password) return {success: false};
+    if(!email || !password) return null;
 
     const user = await usersCollection.findOne({email: payload.email});
 
@@ -15,10 +15,9 @@ export const registerUser = async(payload) => {
         const hashedPassword = await bcrypt.hash(password,10);
         payload.password = hashedPassword;
         const result = await usersCollection.insertOne(payload);
-        const {acknowledged} = result;
-        const stringInsertedId =  result.insertedId.toString();
-        console.log(acknowledged, stringInsertedId);
-        return {acknowledged, stringInsertedId};
+        result.insertedId =  result.insertedId.toString();
+        // console.log(acknowledged, stringInsertedId);
+        return result;
     }
-    return {success: false};
+    return null;
 }

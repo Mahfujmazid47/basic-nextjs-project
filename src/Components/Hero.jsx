@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 const Hero = () => {
@@ -22,10 +23,12 @@ const Hero = () => {
             Discover the latest trends in fashion and electronics. Premium quality products at the best prices, just a click away.
           </p>
           <div className="flex gap-4">
-            <button className="btn btn-primary px-6">Shop Now</button>
-            <button className="btn btn-outline text-white border-white hover:bg-white hover:text-black px-6">
+            <Link href={"/products"}>
+              <button className="btn btn-primary px-6">Shop Now</button>
+            </Link>
+            {/* <button className="btn btn-outline text-white border-white hover:bg-white hover:text-black px-6">
               Explore Deals
-            </button>
+            </button> */}
           </div>
         </div>
       </div>

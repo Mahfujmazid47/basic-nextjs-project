@@ -8,6 +8,7 @@
 - npm install react-icons
 - npm i bcrypt
 - npm install next-auth
+- npm i react-hot-toast
 - 
 
 
