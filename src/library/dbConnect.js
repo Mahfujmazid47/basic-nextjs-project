@@ -17,6 +17,6 @@ export const dbConnect = async(collectionName) => {
         }
     });
 
-    await client.connect();
+    // await client.connect();
     return client.db(process.env.DB_NAME).collection(collectionName);
 };

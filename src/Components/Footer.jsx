@@ -22,7 +22,7 @@ export default function Footer() {
           <ul className="space-y-2">
             <li><Link href="/" className="hover:text-white">Home</Link></li>
             <li><Link href="/products" className="hover:text-white">Products</Link></li>
-            <li><Link href="/services" className="hover:text-white">Add Products</Link></li>
+            <li><Link href="/dashboard/add-product" className="hover:text-white">Add Products</Link></li>
           </ul>
         </div>
 

@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const serviceDetailsPage = async ({ params }) => {
     const p = await params;
-    const res = await fetch(`https://basic-nextjs-project-dun.vercel.app/api/product/${p.id}`)
+    const res = await fetch(`/api/product/${p.id}`)
     const product = await res.json();
 
 
