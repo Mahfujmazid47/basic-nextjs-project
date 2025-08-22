@@ -44,7 +44,7 @@ export default function AddProduct() {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        const res = await fetch("/api/product", {
+        const res = await fetch("https://basic-nextjs-project-dun.vercel.app/api/product", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ ...formData, email: session.user.email }),
