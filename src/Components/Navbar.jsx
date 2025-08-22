@@ -10,17 +10,17 @@ const Navbar = () => {
                 <Link href={"/"}>Home</Link>
             </li>
             <li>
-                <Link href={"/"}>Products</Link>
+                <Link href={"/products"}>Products</Link>
             </li>
             {/* <li>
                 <Link href={"/"}>Home</Link>
             </li> */}
-            <li>
+            {/* <li>
                 <Link href={"/"}>About us</Link>
             </li>
             <li>
                 <Link href={"/"}>Terms & conditions</Link>
-            </li>
+            </li> */}
         </>
     )
 
@@ -38,12 +38,12 @@ const Navbar = () => {
                             {navMenu}
                         </ul>
                     </div>
-                    <Link href="/" className="flex items-center gap-1 font-bold cursor-pointer text-xl">
+                    <Link href="/" className="flex items-center gap-1 font-bold cursor-pointer text-sm md:text-xl">
                         <Image
                             src="https://img.icons8.com/?size=256w&id=13014&format=png"  // তোমার public ফোল্ডারে logo.png রাখতে হবে
                             alt="NextCart Logo"
-                            width={40}
-                            height={40}
+                            width={32}
+                            height={32}
                         />
                         NextCart
                     </Link>
@@ -53,7 +53,7 @@ const Navbar = () => {
                         {navMenu}
                     </ul>
                 </div>
-                <div className="navbar-end space-x-2">
+                <div className="navbar-end md:space-x-2 space-x-1">
                     <label className="swap swap-rotate">
                         {/* this hidden checkbox controls the state */}
                         <input type="checkbox" className="theme-controller" value="dark" />
@@ -77,6 +77,8 @@ const Navbar = () => {
                         </svg>
                     </label>
                     <Link href={"/login"} className="btn hover:scale-105 transition btn-primary rounded">Login</Link>
+
+                    <Link href={"/register"} className="btn hover:scale-105 transition btn-primary rounded">Register</Link>
                 </div>
             </div>
         </div>

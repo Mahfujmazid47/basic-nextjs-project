@@ -1,6 +1,13 @@
 ## NPM packages i Use 
 - npx create-next-app@latest
 - npm i -D daisyui@latest
+- npm install mongodb
+- npx shadcn@latest init
+- npx shadcn@latest add button card input label
+- npm i react-hook-form
+- npm install react-icons
+- npm i bcrypt
+- npm install next-auth
 - 
 
 
